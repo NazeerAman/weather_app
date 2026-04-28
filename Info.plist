@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- App Display Settings -->
+    <key>CFBundleName</key>
+    <string>Weather Intelligence</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.weather.intelligence</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+
+    <!-- iOS Deployment Settings -->
+    <key>MinimumOSVersion</key>
+    <string>12.0</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+
+    <!-- Location Permissions -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We need your location to provide accurate weather forecasts for your area.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>We need your location to provide accurate weather forecasts and send timely alerts.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>We need your location for background weather updates and alerts.</string>
+
+    <!-- Notification Permissions -->
+    <key>UIUserInterfaceStyle</key>
+    <string>Light</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>We need calendar access to show weather for your scheduled events.</string>
+
+    <!-- Health Permissions (if needed) -->
+    <key>NSHealthShareUsageDescription</key>
+    <string>We need access to your health data to provide activity-based recommendations.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>We use health data to provide personalized recommendations.</string>
+
+    <!-- Sensors/Motion Permissions -->
+    <key>NSMotionUsageDescription</key>
+    <string>We use motion data to detect outdoor activities.</string>
+
+    <!-- Camera (for future features) -->
+    <key>NSCameraUsageDescription</key>
+    <string>We use camera access for weather photo reporting.</string>
+
+    <!-- Microphone (for voice features) -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>We use microphone for voice weather queries.</string>
+
+    <!-- Supported Orientations -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- Background Modes -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>location</string>
+        <string>fetch</string>
+        <string>remote-notification</string>
+    </array>
+
+    <!-- HTTP Security Settings -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>api.openweathermap.org</key>
+            <dict>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+                <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+                <key>NSTemporaryExceptionMinimumTLSVersion</key>
+                <string>TLSv1.2</string>
+            </dict>
+            <key>api.weather.gov</key>
+            <dict>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+                <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+            </dict>
+        </dict>
+    </key>
+
+    <!-- Google Maps API Key -->
+    <key>com.google.ios.maps.API_KEY</key>
+    <string>YOUR_GOOGLE_MAPS_API_KEY</string>
+
+    <!-- General App Settings -->
+    <key>GADApplicationIdentifier</key>
+    <string>ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyy</string>
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+</dict>
+</plist>
